@@ -1,0 +1,63 @@
+1
+00:00:00,650 --> 00:00:03,506
+Here's a Bitcoin funding spread I'd like to check.
+
+2
+00:00:03,656 --> 00:00:05,665
+How long would it take to cover my costs?
+
+3
+00:00:06,300 --> 00:00:08,796
+Zegex puts both rates on an eight-hour clock.
+
+4
+00:00:08,946 --> 00:00:11,965
+Here I'd go long on Velocity and short on Phoenix.
+
+5
+00:00:12,500 --> 00:00:14,857
+I'll put a thousand dollars on each side.
+
+6
+00:00:15,007 --> 00:00:17,654
+The first row shows what the pair could earn before costs.
+
+7
+00:00:19,000 --> 00:00:23,389
+With these fees, it takes about four days to break even, if rates hold.
+
+8
+00:00:24,500 --> 00:00:25,951
+Let's try a tougher fill.
+
+9
+00:00:26,101 --> 00:00:29,282
+I'll raise slippage from two basis points to eight per trade.
+
+10
+00:00:30,600 --> 00:00:32,469
+Now it takes almost eight days.
+
+11
+00:00:32,619 --> 00:00:36,288
+If I only planned to hold for a week, I'd pass on this pair.
+
+12
+00:00:38,000 --> 00:00:39,869
+I can track it on paper instead.
+
+13
+00:00:40,019 --> 00:00:44,257
+As payments come in, Zegex compares them with the original estimate.
+
+14
+00:00:45,450 --> 00:00:46,599
+Here's the cross-check.
+
+15
+00:00:46,749 --> 00:00:50,894
+Jupiter charges a borrowing fee, so its funding column stays blank.
+
+16
+00:00:53,100 --> 00:00:56,479
+That's the trade I'd want to understand before putting money on it.
